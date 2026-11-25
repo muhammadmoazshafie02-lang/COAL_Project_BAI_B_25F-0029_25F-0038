@@ -1,0 +1,34 @@
+# Build Output
+*.COM
+*.com
+*.lst
+*.map
+*.bin
+*.o
+*.obj
+
+# Created while Playing (Each Player's own High Score)
+HISCORE.DAT
+hiscore.dat
+
+# Packaged Copies
+*.zip
+
+# DOSBox Files
+dosbox*.conf
+*.log
+stderr.txt
+stdout.txt
+
+# Editor and IDE Files
+.vscode/
+.idea/
+*.swp
+*~
+
+# Word and OS Temporary Files
+~$*.docx
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini
