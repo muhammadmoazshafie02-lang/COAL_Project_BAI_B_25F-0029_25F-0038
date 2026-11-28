@@ -1,6 +1,7 @@
-# Build Output
+# Build Output (allow MARIO.COM for submission)
 *.COM
 *.com
+!MARIO.COM
 *.lst
 *.map
 *.bin
