@@ -1,21 +1,43 @@
-# Build Output (allow MARIO.COM for submission)
-*.COM
-*.com
-!MARIO.COM
+# Build Output (Keep MARIO.COM)
 *.lst
 *.map
 *.bin
 *.o
 *.obj
 
-# Created while Playing (Each Player's own High Score)
-HISCORE.DAT
-hiscore.dat
+# High Score Data (Allow submission)
+!HISCORE.DAT
+!hiscore.dat
+!highscore.dat
+
+# Game Executable
+!MARIO.COM
+!mario.com
+
+# Assembly Source Files
+!*.asm
+!*.ASM
+
+# Required Tools
+!AFD.EXE
+!afd.exe
+!NASM.EXE
+!nasm.exe
+
+# Documentation
+!*.docx
+!*.pdf
+!README*
+!readme*
+
+# Project Modules Folder
+!Modules/
+!modules/
 
 # Packaged Copies
 *.zip
 
-# DOSBox Files
+# DOSBox Temporary Files
 dosbox*.conf
 *.log
 stderr.txt
