@@ -1,7 +1,3 @@
-; Super Mario Engine - 16-bit x86 Assembly (NASM + DOSBox)
-; Build: nasm -f bin Mario_Updated_v3.asm -o MARIO.COM
-; Run  : DOSBox -> MARIO
-
         cpu     186                       ; 16-bit 80186 mode (enables PUSHA/POPA)
         bits    16
         org     100h                      ; DOS .COM files start at offset 100h
